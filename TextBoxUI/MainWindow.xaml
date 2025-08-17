@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:TextBoxUI"
         mc:Ignorable="d"
-        Title="MainWindow" Height="400" Width="300" Background="MistyRose" WindowStyle="None" >
+        Title="MainWindow" Height="534" Width="300" Background="MistyRose" WindowStyle="None" >
     
     <Window.Resources>
         <BooleanToVisibilityConverter x:Key="BoolToVisibilityConverter" />
@@ -103,7 +103,7 @@
         </Style>
     </Window.Resources>
     
-    <Grid Background="Transparent">
+    <Grid Background="Transparent" Margin="0,70">
         <Grid.RowDefinitions>
             <RowDefinition Height="*"/>
             <RowDefinition Height="50"/>
